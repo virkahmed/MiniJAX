@@ -1,0 +1,12 @@
+AI usage: 
+I used Claude (Anthropic) throughout this project. 
+It helped me design the library,
+explained concepts I was learning (reverse-mode AD/backprop, functors, deep vs. shallow embeddings), 
+helped debug my OCaml, generated some parts of the code.
+I wrote substantial parts of the code myself, worked through the reverse-mode derivations by hand, 
+and have read all of the code so I can explain and modify it.
+
+Other sources: 
+Rufflewind's reverse-mode AD tutorial, 
+Karpathy's micrograd, and JAX's Autodidax tutorial.
+
